@@ -1,0 +1,26 @@
+# --- Core LLM / RAG framework ---
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-openai==0.2.9
+langchain-core==0.3.19
+
+# --- Vector store ---
+faiss-cpu==1.9.0
+
+# --- PDF processing ---
+pypdf==5.1.0
+pdfplumber==0.11.4
+
+# --- LLM provider ---
+openai==1.54.4
+tiktoken==0.8.0
+
+# --- Web UI ---
+streamlit==1.40.1
+
+# --- Environment / config ---
+python-dotenv==1.0.1
+
+# --- Utilities ---
+numpy==1.26.4
+pandas==2.2.3
